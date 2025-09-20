@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My love, for you</title>
+  <link rel="icon" type="image/png" href="ramo2.png">
+  <link rel="stylesheet" href="tea.css">
+  <link rel="stylesheet" href="florama.css">
+  <link rel="stylesheet" href="yellow.css">
+</head>
+<body>
+  <canvas id="loveCanvas"></canvas>
+    <audio id="audioLove" src="pre.mp3" preload="auto"></audio>
+
+  <!-- Contenedor para flores random -->
+  <div id="flowers"></div>
+
+<div class="container">
+  <div class="letter">
+    <h1>
+      <strong>Para Camila, con todo mi corazón 💛</strong><br><br>
+      Desde que entraste a mi vida, todo ha cambiado. Me haces sentir feliz cada momento que hablamos, aunque sea a través de una pantalla. 💬<br><br>
+      Aunque no pueda abrazarte 🤗 ni mirarte a los ojos 👀, cada palabra tuya me llena de felicidad. ✨<br><br>
+      A pesar de la distancia, yo te amo con todo mi ser. ❤️<br><br>
+      Es posible que no compartas mis sentimientos, y sé que tal vez no sientas lo mismo que yo. 😔<br><br>
+      No te pido que cambies ni que sientas lo que siento, pero quiero que sepas que mi amor por ti es sincero. 💖<br><br>
+      Te amo. 💖
+    </h1>
+  </div>
+
+  <div class="rose">
+    <div class="flower">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+    </div>
+    <div class="leaf">
+      <div class="stem"></div>
+      <div class="leafs"></div>
+      <div class="leafs"></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+  <script>document.addEventListener('DOMContentLoaded', () => {
+    const audio = document.getElementById('audioLove');
+    let musicStarted = false;
+
+    document.body.addEventListener('click', () => {
+        if (!musicStarted) {
+            audio.play().catch(err => console.log("Error al reproducir audio:", err));
+            musicStarted = true;
+        }
+    });
+});
+</script>
+
+
+
+
+  <script src="tea.js"></script>
+  <script src="yellow.js"></script>
+</body>
+</html>

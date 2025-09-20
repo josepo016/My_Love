@@ -1,0 +1,28 @@
+.flower-bunch {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  right: 0;
+  top: 40%;
+  gap: 10px; /* separación entre flores */
+}
+
+.flower-bunch .rose {
+  width: 150px;
+  height: 250px;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .flower-bunch {
+    position: relative;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .flower-bunch .rose {
+    width: 120px;
+    height: 200px;
+  }
+}
